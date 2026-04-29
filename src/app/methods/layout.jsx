@@ -7,10 +7,10 @@ export default function Layout({ children }) {
 
         <div>
             <Nav />
-            <div className='ms-50'>
+            <div className='max-sm:ms-33 max-md:ms-38 ms-50'>
                 {children}
             </div>
-            <Footer />
+            
         </div>
 
     );

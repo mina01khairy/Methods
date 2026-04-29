@@ -4,7 +4,7 @@ import React from 'react';
 
 export default function Nav() {
     return (
-        <nav className='fixed top-0 bottom-0 flex flex-col justify-between h-lvh bg-gray-900 p-5 text-white text-lg'>
+        <nav className='max-sm:w-2/7 max-md:w-1/5 max-lg:w-1/6  fixed top-0 bottom-0 flex flex-col justify-between h-dvh bg-gray-900 p-5 text-white text-lg'>
             <div className='text-center text-3xl py-3'>
                 <Link href="/">Home</Link>
             </div>
@@ -17,10 +17,8 @@ export default function Nav() {
                 <Link href="/methods/newton">Newton</Link>
                 <Link href="/methods/secant">Secant</Link>
                 <Link href="/methods/gauss_elimination">Gauss Elimination</Link>
-                <Link href="/methods/lu_decomposition">LU Decomposition</Link>
-                <Link href="/methods/cramer_rule">Cramer's Rule</Link>
-                <Link href="/methods/partial_pivoting">Partial Pivoting</Link>
-                <Link href="/methods/golden_section">Golden Section</Link>
+                <Link href="/methods/lu_decomposition">LU</Link>
+
             </div>
 
         </nav>

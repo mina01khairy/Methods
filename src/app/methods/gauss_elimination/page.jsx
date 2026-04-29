@@ -151,17 +151,16 @@ export default function Gauss_Elimination() {
     })
     return (
         <>
-            <div className='text-5xl ms-2 mt-2 '>
+            <div className='text-5xl ms-0 mt-2 max-sm:ms-[9%] max-lg:ms-0'>
                 Gauss Elimination
             </div>
-
             <form onSubmit={formik.handleSubmit} >
 
-                <div className='grid grid-cols-12 w-[40%] m-auto mt-19'>
+                <div className='grid grid-cols-4 w-[30%] max-sm:w-[80%]  max-md:w-[40%] m-auto mt-19'>
 
-                    <div className='col-span-2'>
+                    <div className='col-span-1'>
                         <input
-                            className='border-2 border-white ms-2 rounded w-10 h-10 text-center text-xl '
+                            className='border-2 border-white ms-2 rounded w-10 h-10 text-center text-xl'
                             type="text"
                             name='X11'
                             id='X11'
@@ -170,12 +169,9 @@ export default function Gauss_Elimination() {
                             onBlur={formik.handleBlur}
                             required
                         />
-                        <label className='text-3xl mt-10' htmlFor="X11">X1</label>
                     </div>
 
-                    <div className="col-span-1 text-2xl flex items-center justify-center"><div className="w-5">+</div></div>
-
-                    <div className='col-span-2'>
+                    <div className='col-span-1'>
                         <input
                             className='border-2 border-white ms-2 rounded w-10 h-10 text-center text-xl '
                             type="text"
@@ -186,10 +182,9 @@ export default function Gauss_Elimination() {
                             onBlur={formik.handleBlur}
                             required
                         />
-                        <label className='text-3xl mt-10' htmlFor="X12">X2</label>
                     </div>
-                    <div className="col-span-1 text-2xl flex items-center justify-center"><div className="w-5">+</div></div>
-                    <div className='col-span-2'>
+
+                    <div className='col-span-1'>
                         <input
                             className='border-2 border-white ms-2 rounded w-10 h-10 text-center text-xl '
                             type="text"
@@ -200,10 +195,9 @@ export default function Gauss_Elimination() {
                             onBlur={formik.handleBlur}
                             required
                         />
-                        <label className='text-3xl mt-10' htmlFor="X13">X3</label>
                     </div>
-                    <div className="col-span-1 text-2xl flex items-center justify-center"><div className="w-5">=</div></div>
-                    <div className='col-span-2'>
+
+                    <div className='col-span-1'>
                         <input
                             className='border-2 border-white ms-2 rounded w-10 h-10 text-center text-xl '
                             type="text"
@@ -214,10 +208,9 @@ export default function Gauss_Elimination() {
                             onBlur={formik.handleBlur}
                             required
                         />
-                        <label className='text-3xl mt-10' htmlFor="X14"></label>
                     </div>
 
-                    <div className='col-span-2'>
+                    <div className='col-span-1'>
                         <input
                             className='border-2 border-white ms-2 rounded w-10 h-10 text-center text-xl '
                             type="text"
@@ -228,10 +221,9 @@ export default function Gauss_Elimination() {
                             onBlur={formik.handleBlur}
                             required
                         />
-                        <label className='text-3xl mt-10' htmlFor="X21">X1</label>
                     </div>
-                    <div className="col-span-1 text-2xl flex items-center justify-center"><div className="w-5">+</div></div>
-                    <div className='col-span-2'>
+
+                    <div className='col-span-1'>
                         <input
                             className='border-2 border-white ms-2 rounded w-10 h-10 text-center text-xl '
                             type="text"
@@ -242,10 +234,9 @@ export default function Gauss_Elimination() {
                             onBlur={formik.handleBlur}
                             required
                         />
-                        <label className='text-3xl mt-10' htmlFor="X22">X2</label>
                     </div>
-                    <div className="col-span-1 text-2xl flex items-center justify-center"><div className="w-5">+</div></div>
-                    <div className='col-span-2'>
+
+                    <div className='col-span-1'>
                         <input
                             className='border-2 border-white ms-2 rounded w-10 h-10 text-center text-xl '
                             type="text"
@@ -256,10 +247,9 @@ export default function Gauss_Elimination() {
                             onBlur={formik.handleBlur}
                             required
                         />
-                        <label className='text-3xl mt-10' htmlFor="X23">X3</label>
                     </div>
-                    <div className="col-span-1 text-2xl flex items-center justify-center"><div className="w-5">=</div></div>
-                    <div className='col-span-2'>
+
+                    <div className='col-span-1'>
                         <input
                             className='border-2 border-white ms-2 rounded w-10 h-10 text-center text-xl '
                             type="text"
@@ -270,9 +260,8 @@ export default function Gauss_Elimination() {
                             onBlur={formik.handleBlur}
                             required
                         />
-                        <label className='text-3xl mt-10' htmlFor="X24"></label>
                     </div>
-                    <div className='col-span-2'>
+                    <div className='col-span-1'>
                         <input
                             className='border-2 border-white ms-2 rounded w-10 h-10 text-center text-xl '
                             type="text"
@@ -283,10 +272,9 @@ export default function Gauss_Elimination() {
                             onBlur={formik.handleBlur}
                             required
                         />
-                        <label className='text-3xl mt-10' htmlFor="X31">X1</label>
                     </div>
-                    <div className="col-span-1 text-2xl flex items-center justify-center"><div className="w-5">+</div></div>
-                    <div className='col-span-2'>
+
+                    <div className='col-span-1'>
                         <input
                             className='border-2 border-white ms-2 rounded w-10 h-10 text-center text-xl '
                             type="text"
@@ -297,10 +285,9 @@ export default function Gauss_Elimination() {
                             onBlur={formik.handleBlur}
                             required
                         />
-                        <label className='text-3xl mt-10' htmlFor="X32">X2</label>
                     </div>
-                    <div className="col-span-1 text-2xl flex items-center justify-center"><div className="w-5">+</div></div>
-                    <div className='col-span-2'>
+
+                    <div className='col-span-1'>
                         <input
                             className='border-2 border-white ms-2 rounded w-10 h-10 text-center text-xl '
                             type="text"
@@ -311,10 +298,9 @@ export default function Gauss_Elimination() {
                             onBlur={formik.handleBlur}
                             required
                         />
-                        <label className='text-3xl mt-10' htmlFor="X33">X3</label>
                     </div>
-                    <div className="col-span-1 text-2xl flex items-center justify-center"><div className="w-5">=</div></div>
-                    <div className='col-span-2'>
+
+                    <div className='col-span-1'>
                         <input
                             className='border-2 border-white ms-2 rounded w-10 h-10 text-center text-xl '
                             type="text"
@@ -325,7 +311,6 @@ export default function Gauss_Elimination() {
                             onBlur={formik.handleBlur}
                             required
                         />
-                        <label className='text-3xl mt-10' htmlFor="X34"></label>
                     </div>
 
                 </div>
@@ -337,16 +322,13 @@ export default function Gauss_Elimination() {
 
             </form>
 
+            <div className='mt-20 mx-8 mb-10'>
 
-            <div className='mt-20 mx-8'>
-
-                <div className='grid bg-gray-900 p-2 text-xl rounded-xl text-center  '>
+                <div className='mt-20 grid bg-gray-900 p-2 text-xl w-[80%] mx-auto rounded-xl text-center '>
                     solve
                 </div>
 
-                <div className=" p-2 text-2xl rounded-xl text-center border-x-2 border-b-2">
-
-
+                <div className="rounded-2xl mx-auto w-[80%] overflow-x-auto scrollbar-hide h-80 p-2 text-2xl text-center border-x-2 border-b-2 border-b-gray-400">
 
                     {Data.map((item, i) => (
 
@@ -354,51 +336,42 @@ export default function Gauss_Elimination() {
 
 
                             <div className="my-5">step {item.iter}</div>
-                            <div className='grid grid-cols-11 m-auto p-2 text-2xl rounded-xl text-center  border-2 w-[40%]'>
+                            <div className='grid grid-cols-4 m-auto p-2 text-2xl rounded-xl text-center  border-2 w-[90%]'>
 
-                                <div className='col-span-2'>
+                                <div className='col-span-1'>
                                     {item.X11.toFixed(2)}
                                 </div>
-                                <div className="col-span-1 text-2xl flex items-center justify-center"><div className="w-5">+</div></div>
-                                <div className='col-span-2'>
+                                <div className='col-span-1'>
                                     {item.X12.toFixed(2)}
                                 </div>
-                                <div className="col-span-1 text-2xl flex items-center justify-center"><div className="w-5">+</div></div>
-                                <div className='col-span-2'>
+                                <div className='col-span-1'>
                                     {item.X13.toFixed(2)}
                                 </div>
-                                <div className="col-span-1 text-2xl flex items-center justify-center"><div className="w-5">=</div></div>
-                                <div className='col-span-2'>
+                                <div className='col-span-1'>
                                     {item.X14.toFixed(2)}
                                 </div>
-                                <div className='col-span-2'>
+                                <div className='col-span-1'>
                                     {item.X21.toFixed(2)}
                                 </div>
-                                <div className="col-span-1 text-2xl flex items-center justify-center"><div className="w-5">+</div></div>
-                                <div className='col-span-2'>
+                                <div className='col-span-1'>
                                     {item.X22.toFixed(2)}
                                 </div>
-                                <div className="col-span-1 text-2xl flex items-center justify-center"><div className="w-5">+</div></div>
-                                <div className='col-span-2'>
+                                <div className='col-span-1'>
                                     {item.X23.toFixed(2)}
                                 </div>
-                                <div className="col-span-1 text-2xl flex items-center justify-center"><div className="w-5">=</div></div>
-                                <div className='col-span-2'>
+                                <div className='col-span-1'>
                                     {item.X24.toFixed(2)}
                                 </div>
-                                <div className='col-span-2'>
+                                <div className='col-span-1'>
                                     {item.X31.toFixed(2)}
                                 </div>
-                                <div className="col-span-1 text-2xl flex items-center justify-center"><div className="w-5">+</div></div>
-                                <div className='col-span-2'>
+                                <div className='col-span-1'>
                                     {item.X32.toFixed(2)}
                                 </div>
-                                <div className="col-span-1 text-2xl flex items-center justify-center"><div className="w-5">+</div></div>
-                                <div className='col-span-2'>
+                                <div className='col-span-1'>
                                     {item.X33.toFixed(2)}
                                 </div>
-                                <div className="col-span-1 text-2xl flex items-center justify-center"><div className="w-5">=</div></div>
-                                <div className='col-span-2'>
+                                <div className='col-span-1'>
                                     {item.X34.toFixed(2)}
                                 </div>
 
@@ -414,6 +387,7 @@ export default function Gauss_Elimination() {
                         <div>X3={X3}</div>
                     </div>)}
                 </div>
+
 
             </div>
 

@@ -106,9 +106,9 @@ export default function LU_decomposition() {
         setB2(X24)
         setB3(X34)
 
-        let b1=X14
-        let b2=X24
-        let b3=X34
+        let b1 = X14
+        let b2 = X24
+        let b3 = X34
 
         steps.push({
             iter,
@@ -257,14 +257,14 @@ export default function LU_decomposition() {
     })
     return (
         <>
-            <div className='text-4xl ms-2'>
+            <div className='text-5xl ms-0 mt-2 max-sm:ms-[9%] max-lg:ms-0'>
                 LU Decomposition
             </div>
             <form onSubmit={formik.handleSubmit} >
 
-                <div className='grid grid-cols-12 w-[40%] m-auto mt-19'>
+                <div className='grid grid-cols-4 w-[30%] max-sm:w-[80%]  max-md:w-[40%] m-auto mt-19'>
 
-                    <div className='col-span-2'>
+                    <div className='col-span-1'>
                         <input
                             className='border-2 border-white ms-2 rounded w-10 h-10 text-center text-xl '
                             type="text"
@@ -275,12 +275,10 @@ export default function LU_decomposition() {
                             onBlur={formik.handleBlur}
                             required
                         />
-                        <label className='text-3xl mt-10' htmlFor="X11">X1</label>
                     </div>
 
-                    <div className="col-span-1 text-2xl flex items-center justify-center"><div className="w-5">+</div></div>
 
-                    <div className='col-span-2'>
+                    <div className='col-span-1'>
                         <input
                             className='border-2 border-white ms-2 rounded w-10 h-10 text-center text-xl '
                             type="text"
@@ -291,10 +289,8 @@ export default function LU_decomposition() {
                             onBlur={formik.handleBlur}
                             required
                         />
-                        <label className='text-3xl mt-10' htmlFor="X12">X2</label>
                     </div>
-                    <div className="col-span-1 text-2xl flex items-center justify-center"><div className="w-5">+</div></div>
-                    <div className='col-span-2'>
+                    <div className='col-span-1'>
                         <input
                             className='border-2 border-white ms-2 rounded w-10 h-10 text-center text-xl '
                             type="text"
@@ -305,10 +301,8 @@ export default function LU_decomposition() {
                             onBlur={formik.handleBlur}
                             required
                         />
-                        <label className='text-3xl mt-10' htmlFor="X13">X3</label>
                     </div>
-                    <div className="col-span-1 text-2xl flex items-center justify-center"><div className="w-5">=</div></div>
-                    <div className='col-span-2'>
+                    <div className='col-span-1'>
                         <input
                             className='border-2 border-white ms-2 rounded w-10 h-10 text-center text-xl '
                             type="text"
@@ -319,10 +313,9 @@ export default function LU_decomposition() {
                             onBlur={formik.handleBlur}
                             required
                         />
-                        <label className='text-3xl mt-10' htmlFor="X14"></label>
                     </div>
 
-                    <div className='col-span-2'>
+                    <div className='col-span-1'>
                         <input
                             className='border-2 border-white ms-2 rounded w-10 h-10 text-center text-xl '
                             type="text"
@@ -333,10 +326,8 @@ export default function LU_decomposition() {
                             onBlur={formik.handleBlur}
                             required
                         />
-                        <label className='text-3xl mt-10' htmlFor="X21">X1</label>
                     </div>
-                    <div className="col-span-1 text-2xl flex items-center justify-center"><div className="w-5">+</div></div>
-                    <div className='col-span-2'>
+                    <div className='col-span-1'>
                         <input
                             className='border-2 border-white ms-2 rounded w-10 h-10 text-center text-xl '
                             type="text"
@@ -347,10 +338,8 @@ export default function LU_decomposition() {
                             onBlur={formik.handleBlur}
                             required
                         />
-                        <label className='text-3xl mt-10' htmlFor="X22">X2</label>
                     </div>
-                    <div className="col-span-1 text-2xl flex items-center justify-center"><div className="w-5">+</div></div>
-                    <div className='col-span-2'>
+                    <div className='col-span-1'>
                         <input
                             className='border-2 border-white ms-2 rounded w-10 h-10 text-center text-xl '
                             type="text"
@@ -361,10 +350,8 @@ export default function LU_decomposition() {
                             onBlur={formik.handleBlur}
                             required
                         />
-                        <label className='text-3xl mt-10' htmlFor="X23">X3</label>
                     </div>
-                    <div className="col-span-1 text-2xl flex items-center justify-center"><div className="w-5">=</div></div>
-                    <div className='col-span-2'>
+                    <div className='col-span-1'>
                         <input
                             className='border-2 border-white ms-2 rounded w-10 h-10 text-center text-xl '
                             type="text"
@@ -375,9 +362,8 @@ export default function LU_decomposition() {
                             onBlur={formik.handleBlur}
                             required
                         />
-                        <label className='text-3xl mt-10' htmlFor="X24"></label>
                     </div>
-                    <div className='col-span-2'>
+                    <div className='col-span-1'>
                         <input
                             className='border-2 border-white ms-2 rounded w-10 h-10 text-center text-xl '
                             type="text"
@@ -388,10 +374,8 @@ export default function LU_decomposition() {
                             onBlur={formik.handleBlur}
                             required
                         />
-                        <label className='text-3xl mt-10' htmlFor="X31">X1</label>
                     </div>
-                    <div className="col-span-1 text-2xl flex items-center justify-center"><div className="w-5">+</div></div>
-                    <div className='col-span-2'>
+                    <div className='col-span-1'>
                         <input
                             className='border-2 border-white ms-2 rounded w-10 h-10 text-center text-xl '
                             type="text"
@@ -402,10 +386,8 @@ export default function LU_decomposition() {
                             onBlur={formik.handleBlur}
                             required
                         />
-                        <label className='text-3xl mt-10' htmlFor="X32">X2</label>
                     </div>
-                    <div className="col-span-1 text-2xl flex items-center justify-center"><div className="w-5">+</div></div>
-                    <div className='col-span-2'>
+                    <div className='col-span-1'>
                         <input
                             className='border-2 border-white ms-2 rounded w-10 h-10 text-center text-xl '
                             type="text"
@@ -416,10 +398,8 @@ export default function LU_decomposition() {
                             onBlur={formik.handleBlur}
                             required
                         />
-                        <label className='text-3xl mt-10' htmlFor="X33">X3</label>
                     </div>
-                    <div className="col-span-1 text-2xl flex items-center justify-center"><div className="w-5">=</div></div>
-                    <div className='col-span-2'>
+                    <div className='col-span-1'>
                         <input
                             className='border-2 border-white ms-2 rounded w-10 h-10 text-center text-xl '
                             type="text"
@@ -430,7 +410,6 @@ export default function LU_decomposition() {
                             onBlur={formik.handleBlur}
                             required
                         />
-                        <label className='text-3xl mt-10' htmlFor="X34"></label>
                     </div>
 
                 </div>
@@ -445,11 +424,11 @@ export default function LU_decomposition() {
 
             <div className='mt-20 mx-8'>
 
-                <div className='grid bg-gray-900 p-2 text-xl rounded-xl text-center  '>
+                <div className='mt-20 grid bg-gray-900 p-2 text-xl w-[80%] mx-auto rounded-xl text-center '>
                     solve
                 </div>
 
-                <div className=" p-2 text-2xl rounded-xl text-center border-x-2 border-b-2">
+                <div className="rounded-2xl mb-10 mx-auto w-[80%] overflow-x-auto scrollbar-hide h-80 p-2 text-2xl text-center border-x-2 border-b-2 border-b-gray-400">
 
                     {Data.map((item, i) => (
 
@@ -457,51 +436,42 @@ export default function LU_decomposition() {
 
 
                             <div className="my-5">step {item.iter}</div>
-                            <div className='grid grid-cols-11 m-auto p-2 text-2xl rounded-xl text-center  border-2 w-[40%]'>
+                            <div className='grid grid-cols-4 m-auto p-2 text-2xl rounded-xl text-center  border-2 w-[40%]  max-sm:w-[170%] max-md:w-[90%] max-lg:w-[80%] max-xl:w-[60%]'>
 
-                                <div className='col-span-2'>
+                                <div className='col-span-1'>
                                     {item.X11.toFixed(2)}
                                 </div>
-                                <div className="col-span-1 text-2xl flex items-center justify-center"><div className="w-5">+</div></div>
-                                <div className='col-span-2'>
+                                <div className='col-span-1'>
                                     {item.X12.toFixed(2)}
                                 </div>
-                                <div className="col-span-1 text-2xl flex items-center justify-center"><div className="w-5">+</div></div>
-                                <div className='col-span-2'>
+                                <div className='col-span-1'>
                                     {item.X13.toFixed(2)}
                                 </div>
-                                <div className="col-span-1 text-2xl flex items-center justify-center"><div className="w-5">=</div></div>
-                                <div className='col-span-2'>
+                                <div className='col-span-1'>
                                     {item.X14.toFixed(2)}
                                 </div>
-                                <div className='col-span-2'>
+                                <div className='col-span-1'>
                                     {item.X21.toFixed(2)}
                                 </div>
-                                <div className="col-span-1 text-2xl flex items-center justify-center"><div className="w-5">+</div></div>
-                                <div className='col-span-2'>
+                                <div className='col-span-1'>
                                     {item.X22.toFixed(2)}
                                 </div>
-                                <div className="col-span-1 text-2xl flex items-center justify-center"><div className="w-5">+</div></div>
-                                <div className='col-span-2'>
+                                <div className='col-span-1'>
                                     {item.X23.toFixed(2)}
                                 </div>
-                                <div className="col-span-1 text-2xl flex items-center justify-center"><div className="w-5">=</div></div>
-                                <div className='col-span-2'>
+                                <div className='col-span-1'>
                                     {item.X24.toFixed(2)}
                                 </div>
-                                <div className='col-span-2'>
+                                <div className='col-span-1'>
                                     {item.X31.toFixed(2)}
                                 </div>
-                                <div className="col-span-1 text-2xl flex items-center justify-center"><div className="w-5">+</div></div>
-                                <div className='col-span-2'>
+                                <div className='col-span-1'>
                                     {item.X32.toFixed(2)}
                                 </div>
-                                <div className="col-span-1 text-2xl flex items-center justify-center"><div className="w-5">+</div></div>
-                                <div className='col-span-2'>
+                                <div className='col-span-1'>
                                     {item.X33.toFixed(2)}
                                 </div>
-                                <div className="col-span-1 text-2xl flex items-center justify-center"><div className="w-5">=</div></div>
-                                <div className='col-span-2'>
+                                <div className='col-span-1'>
                                     {item.X34.toFixed(2)}
                                 </div>
 
@@ -514,14 +484,14 @@ export default function LU_decomposition() {
                     {(X1 == null && X2 == null && X3 == null ? null :
                         <div>
 
-                            <div className="flex justify-center gap-x-7 my-4">
+                            <div className="flex justify-center gap-x-7 max-sm:gap-x-10 max-sm:ms-40 my-4">
                                 <div>X1={X1}</div>
                                 <div>X2={X2}</div>
                                 <div>X3={X3}</div>
                             </div>
-                            <div className="flex">
+                            <div className="flex max-sm:w-[500%] max-md:w-[200%] max-lg:w-[170%] max-xl:w-[120%]">
 
-                                <div className="w-[50%]">
+                                <div className="w-[50%] ">
                                     <div className=" grid grid-cols-6">
                                         <div className="col-span-6 my-7 justify-center">LC=B</div>
                                     </div>
@@ -552,7 +522,7 @@ export default function LU_decomposition() {
                                             <div className="col-span-1">{B3}</div>
                                         </div>
                                     </div>
-                                    <div className="flex justify-center gap-x-7 my-4">
+                                    <div className="flex justify-center gap-x-7 max-sm:gap-x-5 my-4">
                                         <div>LC1={LC1}</div>
                                         <div>LC2={LC2}</div>
                                         <div>LC3={LC3}</div>
@@ -592,11 +562,11 @@ export default function LU_decomposition() {
                                             <div className="col-span-1">{LC3}</div>
                                         </div>
                                     </div>
-                                        <div className="flex justify-center gap-x-7 my-4">
-                                            <div>UX1={UX1}</div>
-                                            <div>UX2={UX2}</div>
-                                            <div>UX3={UX3}</div>
-                                        </div>
+                                    <div className="flex justify-center gap-x-7 max-sm:gap-x-5 my-4">
+                                        <div>UX1={UX1}</div>
+                                        <div>UX2={UX2}</div>
+                                        <div>UX3={UX3}</div>
+                                    </div>
                                 </div>
                             </div>
                         </div>
