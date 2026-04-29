@@ -99,37 +99,6 @@ export default function Home() {
         </div>
       </div>
 
-      <div className="h-lvh flex items-center justify-center ">
-        <div>
-          <div className="text-center text-4xl">A method for solving linear systems using determinants of matrices.
-            Each variable is found by replacing a column with constants and dividing by the determinant of the original matrix.</div>
-          <div className="text-center mt-10 text-4xl">
-            <Link className="bg-blue-600 hover:bg-blue-700 px-5 py-2 rounded-lg transition" href="/methods/cramer_rule">Cramer's Rule</Link>
-          </div>
-        </div>
-      </div>
-
-      <div className="h-lvh flex items-center justify-center ">
-        <div>
-          <div className="text-center text-4xl">A technique used in Gaussian elimination to improve numerical stability.
-            It swaps rows to place the largest available value in the pivot position.</div>
-          <div className="text-center mt-10 text-4xl">
-            <Link className="bg-blue-600 hover:bg-blue-700 px-5 py-2 rounded-lg transition" href="/methods/partial_pivoting">Partial Pivoting</Link>
-          </div>
-        </div>
-      </div>
-
-      <div className="h-lvh flex items-center justify-center ">
-        <div>
-          <div className="text-center text-4xl">An optimization method used to find the minimum or maximum of a function within an interval.
-            It reduces the search range using the golden ratio without needing derivatives.</div>
-          <div className="text-center mt-10 text-4xl">
-            <Link className="bg-blue-600 hover:bg-blue-700 px-5 py-2 rounded-lg transition" href="/methods/golden_section">Goledn Section</Link>
-          </div>
-        </div>
-      </div>
-
-
 
 
 
